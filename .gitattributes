@@ -1,0 +1,2 @@
+# Keep the same line endings on Windows, so the fixture matches its generator byte for byte.
+fixtures/*.csv text eol=lf

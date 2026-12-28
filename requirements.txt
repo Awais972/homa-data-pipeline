@@ -1,0 +1,6 @@
+# Needed for the FFT features and the benchmark. Everything else is standard library.
+# requirements-lock.txt has the exact versions that produced results/benchmark.md.
+numpy>=2,<3
+scikit-learn>=1.5,<2
+# Figures in the study notebooks and plots (matplotlib is not needed by the detector itself).
+matplotlib>=3.9,<4
