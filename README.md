@@ -8,16 +8,15 @@ This is a personal prototype. It has not been tested on a real drone, and the de
 
 ```mermaid
 flowchart LR
-    A[Public flight recordings] --> B[Download and SHA-256 check]
-    B --> C[Unit conversion and data checks]
-    C --> D[NumPy and FFT features]
-    D --> E[Feature table, 12,620 rows]
-    E --> F[Detector comparison]
-    G[Simulator telemetry] --> H[Exporter: clean, batch, retry]
-    H --> I[(PostgreSQL on Supabase)]
+    A[Recordings] --> B[Download]
+    B --> C[Check]
+    C --> D[Features]
+    D --> E[Compare]
+    G[Simulator] --> H[Exporter]
+    H --> I[(PostgreSQL)]
 ```
 
-These are two separate paths. The feature table is a CSV file. Only simulator telemetry goes to PostgreSQL.
+These are two separate paths. Flight recordings are downloaded, checked and turned into a feature table of 12,620 rows, saved as a CSV file. Only simulator telemetry goes to PostgreSQL, which runs on Supabase.
 
 | Step | File |
 |---|---|
